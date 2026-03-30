@@ -1,0 +1,128 @@
+/* CanFinPulse Custom Styles */
+
+:root {
+  --cfp-primary: #1a365d;
+  --cfp-accent: #e53e3e;
+  --cfp-bg-light: #f7fafc;
+  --cfp-border: #e2e8f0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.navbar {
+  background-color: var(--cfp-primary) !important;
+  border-bottom: 3px solid var(--cfp-accent);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.section-header {
+  background: linear-gradient(135deg, var(--cfp-primary), #2d4a7a);
+  color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.section-header p {
+  margin: 0.5rem 0 0 0;
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+.insight-card {
+  background: white;
+  border: 1px solid var(--cfp-border);
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid var(--cfp-accent);
+}
+
+.insight-card h4 {
+  color: var(--cfp-primary);
+  margin-top: 0;
+  font-size: 0.95rem;
+}
+
+.insight-card p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: #4a5568;
+}
+
+.deck-takeaway {
+  background: #fffbeb;
+  border: 1px solid #f6e05e;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.deck-takeaway::before {
+  content: "📊 Deck Takeaway: ";
+  font-weight: 600;
+}
+
+.why-matters {
+  color: #718096;
+  font-size: 0.85rem;
+  font-style: italic;
+  margin-top: 0.25rem;
+}
+
+.loading-message {
+  text-align: center;
+  padding: 3rem;
+  color: #718096;
+}
+
+.loading-message h3 {
+  color: var(--cfp-primary);
+}
+
+.stat-box {
+  text-align: center;
+  padding: 1rem;
+  background: var(--cfp-bg-light);
+  border-radius: 8px;
+  border: 1px solid var(--cfp-border);
+}
+
+.stat-box .stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--cfp-primary);
+}
+
+.stat-box .stat-label {
+  font-size: 0.8rem;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.disclaimer {
+  background: #f0fff4;
+  border: 1px solid #c6f6d5;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  font-size: 0.8rem;
+  color: #2f855a;
+}
+
+/* Shinylive container styling */
+.shinylive-wrapper {
+  min-height: 600px;
+}
